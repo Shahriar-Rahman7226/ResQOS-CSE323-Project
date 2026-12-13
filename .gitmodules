@@ -1,0 +1,5 @@
+[submodule "xv6-riscv"]
+    path = xv6-riscv
+    url = https://github.com/Shahriar-Rahman7226/xv6-riscv.git
+    branch = shahriar-xv6-riscv
+
